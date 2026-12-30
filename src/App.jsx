@@ -2,9 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import "./App.css";
 import profileImage from "./assets/profile.jpg";
 
-/* =========================================================
-   PROJECTS
-========================================================= */
+/* PROJECTS */
 
 const projects = [
   {
@@ -297,9 +295,7 @@ const skillGroups = [
   },
 ];
 
-/* =========================================================
-   EXPERIENCE
-========================================================= */
+/* EXPERIENCE */
 
 const experiences = [
   {
@@ -348,9 +344,7 @@ const experiences = [
   },
 ];
 
-/* =========================================================
-   MAIN APP
-========================================================= */
+/* MAIN APP */
 
 function App() {
   const [activeCategory, setActiveCategory] = useState("All");
@@ -604,7 +598,7 @@ function App() {
           </div>
 
           <div className="github-visual">
-            <div className="github-icon">&lt;/&gt;</div>
+            <div className="github-icon">GitHub</div>
             <div className="github-code-line"></div>
             <div className="github-code-line short"></div>
             <div className="github-code-line"></div>
@@ -845,7 +839,7 @@ function App() {
               <div className="project-highlights">
                 {project.highlights.map((highlight) => (
                   <span key={highlight}>
-                    ✓ {highlight}
+                    {highlight}
                   </span>
                 ))}
               </div>
@@ -1004,7 +998,7 @@ function App() {
            {new Date().getFullYear()} Mustapha Tiamiyu. Built by Mustapha Tiamiyu.
         </p>
 
-        <a href="#home">Back to top ↑</a>
+        <a href="#home">Back to top</a>
       </footer>
     </div>
   );
