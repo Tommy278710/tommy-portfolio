@@ -204,9 +204,25 @@ const projects = [
     status: "Developed",
     linkType: "GitHub",
   },
+  {
+    title: "Face Detection Model",
+    githubUrl: "https://github.com/Tommy278710/face-detection-model",
+    category: "Computer Vision",
+    type: "Computer Vision and Image Processing",
+    description:
+      "A Python project using OpenCV and Haar cascade classifiers to detect faces in images.",
+    technologies: ["Python", "OpenCV", "Haar Cascades", "Jupyter Notebook"],
+    highlights: [
+      "Face detection with a pre-trained classifier",
+      "Image processing with OpenCV",
+      "Notebook-based experiments",
+    ],
+    status: "Experiment",
+    linkType: "GitHub",
+  },
 ];
 
-/* =========================================================
+/* =====
    SKILLS
 ========================================================= */
 
@@ -238,19 +254,6 @@ const skillGroups = [
   },
 
   {
-    title: "Data Analysis",
-    description:
-      "Working with data to clean, analyze, visualize, and extract meaningful insights that can support better understanding and decisions.",
-    skills: [
-      "Data Science",
-      "Data Analysis",
-      "Pandas",
-      "NumPy",
-      "Matplotlib",
-      "Data Visualization",
-    ],
-  },
-
   {
     title: "Computer Vision",
     description:
@@ -323,7 +326,7 @@ const experiences = [
     tags: [
       "AI",
       "Machine Learning",
-      "Data Science",
+      "Data Analysis",
       "Computer Vision",
       "NLP",
     ],
@@ -340,7 +343,7 @@ const experiences = [
       "Python",
       "Programming",
       "Machine Learning",
-      "Data Science",
+      "Data Analysis",
     ],
   },
 ];
@@ -432,10 +435,7 @@ function App() {
           </h1>
 
           <p className="hero-description">
-            I'm <strong>Mustapha Tiamiyu</strong>, an Artificial
-            Intelligence Technology professional focused on Artificial
-            Intelligence, Machine Learning, Data Science, Computer Vision,
-            and practical software development.
+            I'm <strong>Mustapha Tiamiyu</strong>, an AI and machine learning engineer focused on developing, evaluating and improving practical machine learning systems.
           </p>
 
           <div className="status-badge">
@@ -454,11 +454,6 @@ function App() {
           </div>
 
           <div className="hero-stats">
-            <div>
-              <strong>5+</strong>
-              <span>Years Learning & Building</span>
-            </div>
-
             <div>
               <strong>2</strong>
               <span>Years ICT Experience</span>
@@ -482,25 +477,13 @@ function App() {
             </div>
           </div>
 
-          <div className="floating-card card-python">
-            <span></span>
-            Python
-          </div>
+          <div className="floating-card card-python">Python</div>
 
-          <div className="floating-card card-ml">
-            <span></span>
-            Machine Learning
-          </div>
+          <div className="floating-card card-ml">Machine Learning</div>
 
-          <div className="floating-card card-data">
-            <span></span>
-            Data Science
-          </div>
+          <div className="floating-card card-data">Natural Language Processing</div>
 
-          <div className="floating-card card-cv">
-            <span></span>
-            Computer Vision
-          </div>
+          <div className="floating-card card-cv">Computer Vision</div>
         </div>
       </section>
 
@@ -518,10 +501,7 @@ function App() {
           </h2>
 
           <p>
-            My journey has been shaped by self-learning, experimentation,
-            academic development, practical ICT experience, and a genuine
-            interest in understanding how technology can solve real
-            problems.
+            My work is shaped by academic training, independent study, practical ICT experience and project development. I focus on understanding the methods behind a system and testing whether they solve the problem they were built for.
           </p>
         </div>
 
@@ -545,13 +525,7 @@ function App() {
           {/* About Text */}
           <div className="about-text reveal">
             <p>
-              I am <strong>Mustapha Tiamiyu</strong>, an Artificial
-              Intelligence Technology student with a growing professional
-              focus on{" "}
-              <strong>
-                AI Engineering, Machine Learning, Data Science, and
-                Computer Vision.
-              </strong>
+              I am <strong>Mustapha Tiamiyu</strong>, an AI and machine learning engineer focused on machine learning systems, natural language processing, computer vision and large language model applications.
             </p>
 
             <p>
@@ -572,12 +546,7 @@ function App() {
             </p>
 
             <p>
-              Over time, my interests have become increasingly focused on
-              artificial intelligence and data-driven technologies. I enjoy
-              working with data, developing machine learning models,
-              exploring computer vision, experimenting with NLP, and
-              building applications that turn technical concepts into
-              useful solutions.
+              I work on machine learning models, text processing, computer vision and applications that make these techniques accessible through a clear interface.
             </p>
 
             <p>
@@ -621,10 +590,7 @@ function App() {
             <h2>Explore My Work on GitHub.</h2>
 
             <p>
-              Explore my collection of projects, experiments, source
-              code, and continuous learning journey in Artificial
-              Intelligence, Machine Learning, Data Science, Computer
-              Vision, and software development.
+              Browse source code and project work in AI engineering, machine learning, natural language processing and computer vision.
             </p>
 
             <a
@@ -654,9 +620,7 @@ function App() {
           <h2>Areas Where I Build & Explore.</h2>
 
           <p>
-            My work sits at the intersection of artificial intelligence,
-            machine learning, data, computer vision, and practical
-            software development.
+            My work focuses on AI engineering, machine learning, natural language processing, computer vision and application development.
           </p>
         </div>
 
@@ -680,17 +644,6 @@ function App() {
               Developing and experimenting with machine learning models
               for classification, prediction, recommendation, and
               intelligent decision systems.
-            </p>
-          </article>
-
-          <article className="service-card reveal">
-            <span className="service-number">03</span>
-            <div className="service-icon">DS</div>
-            <h3>Data Science</h3>
-            <p>
-              Working with data through cleaning, analysis, visualization,
-              feature engineering, and model evaluation to discover useful
-              insights.
             </p>
           </article>
 
@@ -836,9 +789,7 @@ function App() {
           </h2>
 
           <p>
-            From machine learning and data analysis to computer vision,
-            generative AI, NLP, and web development, these projects
-            represent my journey of learning by building.
+            These projects cover machine learning, natural language processing, computer vision and practical AI applications.
           </p>
         </div>
 
@@ -853,11 +804,7 @@ function App() {
             <span>AI & ML Areas</span>
           </div>
 
-          <div>
-            <strong>5+</strong>
-            <span>Years Learning</span>
           </div>
-        </div>
 
         <div className="filter-container reveal">
           {categories.map((category) => (
