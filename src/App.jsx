@@ -220,9 +220,7 @@ const projects = [
   },
 ];
 
-/* =====
-   SKILLS
-========================================================= */
+/* Portfolio styles */
 
 const skillGroups = [
   {
