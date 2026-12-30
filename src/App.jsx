@@ -109,10 +109,10 @@ const projects = [
   {
     title: "AI Music Generation",
     githubUrl: "https://github.com/Tommy278710/code-alpha-intern-tasks",
-    category: "Generative AI",
+    category: "AI Experiments",
     type: "Markov Models and Music Generation",
     description:
-      "An experimental AI music generation project that explores the creation of musical sequences using probabilistic Markov models and MIDI-based musical data.",
+      "A notebook experiment that extracts note sequences from MIDI files and uses a first-order Markov model to generate a new sequence.",
     technologies: [
       "Python",
       "Artificial Intelligence",
@@ -121,12 +121,12 @@ const projects = [
       "Music Generation",
     ],
     highlights: [
-      "AI-generated musical sequences",
+      "MIDI note and chord extraction",
       "Probabilistic modeling",
       "Markov chain experimentation",
       "MIDI-based music generation",
     ],
-    status: "Developed",
+    status: "Experiment",
     linkType: "GitHub",
   },
 
@@ -136,7 +136,7 @@ const projects = [
     category: "NLP & Chatbots",
     type: "NLP and Educational Chatbot",
     description:
-      "A chatbot designed to answer frequently asked questions related to Computer Science topics, providing users with quick access to structured academic information.",
+      "A retrieval-based FAQ chatbot that matches a question to stored Computer Science questions using TF-IDF and cosine similarity.",
     technologies: [
       "Python",
       "NLP",
@@ -145,9 +145,9 @@ const projects = [
     ],
     highlights: [
       "Computer Science FAQ responses",
-      "Natural language interaction",
+      "TF-IDF question matching",
       "Academic information support",
-      "Conversational interface",
+      "Cosine similarity retrieval",
     ],
     status: "Developed",
     linkType: "GitHub",
@@ -199,7 +199,7 @@ const projects = [
       "Lectures and publications",
       "Registration and contact pages",
     ],
-    status: "Developed",
+    status: "In Progress",
     linkType: "GitHub",
   },
   {
