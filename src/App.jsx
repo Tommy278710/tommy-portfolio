@@ -335,7 +335,6 @@ const experiences = [
       "Python",
       "Programming",
       "Machine Learning",
-      "Data Analysis",
     ],
   },
 ];
@@ -508,7 +507,7 @@ function App() {
 
             <div className="about-floating-card">
               <strong>AI</strong>
-              <span>Building with intelligence</span>
+              <span>Machine Learning and AI Projects</span>
             </div>
           </div>
 
@@ -580,7 +579,7 @@ function App() {
               rel="noreferrer"
               className="github-button"
             >
-              Visit My GitHub <span></span>
+              Visit My GitHub
             </a>
           </div>
 
@@ -611,7 +610,7 @@ function App() {
             <div className="service-icon">AI</div>
             <h3>Artificial Intelligence</h3>
             <p>
-              Exploring intelligent systems and AI-powered applications
+              Building and evaluating machine learning systems and AI applications
               that can automate tasks, process information, and support
               better decision-making.
             </p>
