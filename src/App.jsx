@@ -26,7 +26,7 @@ const projects = [
       "Student submission processing",
       "Academic assessment support",
     ],
-    status: "Developed",
+    status: "In Progress",
     linkType: "GitHub",
   },
 
@@ -75,7 +75,7 @@ const projects = [
       "Deep learning experimentation",
       "Improving performance across diverse skin tones",
     ],
-    status: "Developed",
+    status: "Experiment",
     linkType: "GitHub",
   },
 
@@ -149,7 +149,7 @@ const projects = [
       "Academic information support",
       "Cosine similarity retrieval",
     ],
-    status: "Developed",
+    status: "Experiment",
     linkType: "GitHub",
   },
 
@@ -173,7 +173,7 @@ const projects = [
       "Natural language processing",
       "Machine learning classification",
     ],
-    status: "Developed",
+    status: "Experiment",
     linkType: "GitHub",
   },
 
@@ -185,7 +185,7 @@ const projects = [
     category: "Web Development",
     type: "Educational Website Development",
     description:
-      "A professional educational website created for Al-Maymun Islamic Institute, providing information about academic programs, lectures, publications, library resources, registration, and contact information.",
+      "An educational institute website project with an emerald green and gold interface. The current repository still needs its complete Flask template set before every page can be reproduced from a clean checkout.",
     technologies: [
       "Python",
       "Flask",
