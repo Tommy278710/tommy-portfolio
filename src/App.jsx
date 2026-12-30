@@ -9,10 +9,11 @@ import profileImage from "./assets/profile.jpg";
 const projects = [
   {
     title: "AI Assignment Grading System",
+    githubUrl: "https://github.com/Tommy278710/AI-Assignment-Grading-System",
     category: "Artificial Intelligence",
-    type: "AI / NLP / Education Technology",
+    type: "AI, NLP and Education Technology",
     description:
-      "An AI-powered academic assessment platform designed to support lecturers in evaluating student assignments using marking guides, rubrics, intelligent evaluation workflows, and automated feedback.",
+      "An academic assessment application that uses a supplied marking guide to help lecturers review student assignments and prepare feedback.",
     technologies: [
       "Python",
       "Artificial Intelligence",
@@ -33,10 +34,11 @@ const projects = [
 
   {
     title: "Phishing Email Detection System",
+    githubUrl: "https://github.com/Tommy278710/email-phishing-detection",
     category: "Machine Learning",
-    type: "NLP / Cybersecurity / Classification",
+    type: "NLP, Email Security and Classification",
     description:
-      "A machine learning and natural language processing system that analyzes email content and classifies messages as phishing or legitimate using TF-IDF feature extraction and multiple machine learning algorithms.",
+      "An email classification application that uses TF-IDF features and several machine learning models to distinguish phishing messages from legitimate email.",
     technologies: [
       "Python",
       "NLP",
@@ -57,8 +59,9 @@ const projects = [
 
   {
     title: "Makeup Transfer System",
+    githubUrl: "https://github.com/Tommy278710/makeup-transfer-system",
     category: "Computer Vision",
-    type: "Computer Vision / Deep Learning",
+    type: "Computer Vision and Deep Learning",
     description:
       "A computer vision and deep learning project focused on transferring makeup styles between facial images. The project explores image-to-image transformation and continues to be improved for better performance across diverse skin tones.",
     technologies: [
@@ -80,10 +83,11 @@ const projects = [
 
   {
     title: "Smart Emergency Response Platform",
+    githubUrl: "https://github.com/Tommy278710/smart-emergency-response",
     category: "Web Development",
-    type: "Django / Emergency Response / GPS",
+    type: "Django and Location-Based Reporting",
     description:
-      "A smart emergency reporting and dispatch platform designed to help users report emergencies while providing relevant location information to support faster and more effective response.",
+      "A Django application for submitting emergency reports, recording incident details and tracking report status.",
     technologies: [
       "Python",
       "Django",
@@ -97,87 +101,18 @@ const projects = [
       "Emergency type and severity classification",
       "Smart reporting workflow",
     ],
-    status: "Live Demo",
-    linkType: "Live",
-    liveUrl: "https://smart-emergency-response-platform.onrender.com",
-  },
-
-  {
-    title: "RAG Past Questions AI Agent",
-    category: "Generative AI",
-    type: "RAG / LLM / NLP",
-    description:
-      "A Retrieval-Augmented Generation system designed to store, retrieve, and answer questions from past examination papers. The system combines semantic search with AI-generated responses and supports filtering by academic information.",
-    technologies: [
-      "Python",
-      "RAG",
-      "LLM",
-      "NLP",
-      "ChromaDB",
-      "Streamlit",
-      "Groq",
-    ],
-    highlights: [
-      "Past question ingestion",
-      "Semantic document retrieval",
-      "AI-powered question answering",
-      "Academic question filtering",
-    ],
     status: "Developed",
     linkType: "GitHub",
   },
 
-  {
-    title: "Movie Recommendation System",
-    category: "Machine Learning",
-    type: "Recommendation Systems / Data Science",
-    description:
-      "A movie recommendation system exploring both content-based filtering and neural recommendation approaches to provide personalized movie suggestions based on user and item information.",
-    technologies: [
-      "Python",
-      "Machine Learning",
-      "Neural Networks",
-      "Data Science",
-      "Recommendation Systems",
-    ],
-    highlights: [
-      "Content-based recommendation",
-      "Neural recommendation approach",
-      "Personalized movie suggestions",
-      "Recommendation system experimentation",
-    ],
-    status: "Developed",
-    linkType: "GitHub",
-  },
 
-  {
-    title: "COVID-19 Trends Analysis",
-    category: "Data Science",
-    type: "Data Analysis / Visualization",
-    description:
-      "A data analysis project that explores historical COVID-19 results and trends through data cleaning, processing, analysis, visualization, and interpretation of historical patterns.",
-    technologies: [
-      "Python",
-      "Pandas",
-      "NumPy",
-      "Matplotlib",
-      "Data Analysis",
-      "Data Visualization",
-    ],
-    highlights: [
-      "Historical COVID-19 data analysis",
-      "Data cleaning and processing",
-      "Trend exploration",
-      "Data visualization",
-    ],
-    status: "Developed",
-    linkType: "GitHub",
-  },
+
 
   {
     title: "AI Music Generation",
+    githubUrl: "https://github.com/Tommy278710/code-alpha-intern-tasks",
     category: "Generative AI",
-    type: "AI / Music / Markov Models",
+    type: "Markov Models and Music Generation",
     description:
       "An experimental AI music generation project that explores the creation of musical sequences using probabilistic Markov models and MIDI-based musical data.",
     technologies: [
@@ -199,8 +134,9 @@ const projects = [
 
   {
     title: "Computer Science FAQ Chatbot",
+    githubUrl: "https://github.com/Tommy278710/code-alpha-intern-tasks",
     category: "NLP & Chatbots",
-    type: "NLP / Chatbot / Education",
+    type: "NLP and Educational Chatbot",
     description:
       "A chatbot designed to answer frequently asked questions related to Computer Science topics, providing users with quick access to structured academic information.",
     technologies: [
@@ -221,8 +157,9 @@ const projects = [
 
   {
     title: "Spam & Ham Classification",
+    githubUrl: "https://github.com/Tommy278710/Snip",
     category: "Machine Learning",
-    type: "NLP / Text Classification",
+    type: "NLP and Text Classification",
     description:
       "A machine learning classification system that determines whether text messages are spam or legitimate ham messages using natural language processing and classification techniques.",
     technologies: [
@@ -242,62 +179,21 @@ const projects = [
     linkType: "GitHub",
   },
 
-  {
-    title: "Real-Time Object Detection & Tracking",
-    category: "Computer Vision",
-    type: "Computer Vision / Object Detection",
-    description:
-      "A computer vision project focused on detecting and tracking objects in real-time video streams, exploring practical applications of visual recognition and tracking.",
-    technologies: [
-      "Python",
-      "OpenCV",
-      "Computer Vision",
-      "Object Detection",
-      "Object Tracking",
-    ],
-    highlights: [
-      "Real-time object detection",
-      "Video processing",
-      "Object tracking",
-      "Computer vision experimentation",
-    ],
-    status: "Developed",
-    linkType: "GitHub",
-  },
 
-  {
-    title: "Cartoonization System",
-    category: "Computer Vision",
-    type: "Image Processing / Computer Vision",
-    description:
-      "An image processing and computer vision project that transforms ordinary images into cartoon-style visual outputs using image filtering and visual processing techniques.",
-    technologies: [
-      "Python",
-      "OpenCV",
-      "Computer Vision",
-      "Image Processing",
-    ],
-    highlights: [
-      "Image cartoonization",
-      "Image filtering",
-      "Computer vision processing",
-      "Visual transformation",
-    ],
-    status: "Developed",
-    linkType: "GitHub",
-  },
 
   {
     title: "Al-Maymun Islamic Institute Website",
+    githubUrl: "https://github.com/Tommy278710/al-maymun-islamic-institute",
     category: "Web Development",
-    type: "Educational Website / Frontend Development",
+    type: "Educational Website Development",
     description:
       "A professional educational website created for Al-Maymun Islamic Institute, providing information about academic programs, lectures, publications, library resources, registration, and contact information.",
     technologies: [
+      "Python",
+      "Flask",
+      "SQLite",
       "HTML",
       "CSS",
-      "JavaScript",
-      "Responsive Web Design",
     ],
     highlights: [
       "Educational institution website",
@@ -342,7 +238,7 @@ const skillGroups = [
   },
 
   {
-    title: "Data Science",
+    title: "Data Analysis",
     description:
       "Working with data to clean, analyze, visualize, and extract meaningful insights that can support better understanding and decisions.",
     skills: [
@@ -421,9 +317,9 @@ const experiences = [
   {
     period: "Continuous Development",
     organization: "Self-Learning & Projects",
-    title: "AI, Machine Learning & Data Science",
+    title: "AI and Machine Learning Engineering",
     description:
-      "Continuous self-learning and practical project development focused on Artificial Intelligence, Machine Learning, Data Science, Computer Vision, NLP, Generative AI, and software development.",
+      "Continuous learning and project development focused on AI engineering, machine learning, natural language processing, computer vision, and large language model applications.",
     tags: [
       "AI",
       "Machine Learning",
@@ -436,9 +332,9 @@ const experiences = [
   {
     period: "Academic Development",
     organization: "Artificial Intelligence Technology",
-    title: "Artificial Intelligence Technology Student",
+    title: "Higher National Diploma in Artificial Intelligence Technology",
     description:
-      "Academic development focused on Artificial Intelligence, programming, machine learning, data science, computer vision, natural language processing, and practical technology projects.",
+      "Academic training in artificial intelligence, programming, machine learning, computer vision, natural language processing, and practical technology projects.",
     tags: [
       "Artificial Intelligence",
       "Python",
@@ -527,12 +423,12 @@ function App() {
       <section className="hero section" id="home">
         <div className="hero-content reveal">
           <p className="eyebrow">
-            AI • MACHINE LEARNING • DATA SCIENCE
+            AI ENGINEERING • MACHINE LEARNING
           </p>
 
           <h1>
-            Building Intelligent
-            <span> Solutions for Real-World Problems.</span>
+            Building Machine Learning
+            <span> Systems and AI Applications.</span>
           </h1>
 
           <p className="hero-description">
@@ -587,22 +483,22 @@ function App() {
           </div>
 
           <div className="floating-card card-python">
-            <span>🐍</span>
+            <span></span>
             Python
           </div>
 
           <div className="floating-card card-ml">
-            <span>🧠</span>
+            <span></span>
             Machine Learning
           </div>
 
           <div className="floating-card card-data">
-            <span>📊</span>
+            <span></span>
             Data Science
           </div>
 
           <div className="floating-card card-cv">
-            <span>👁</span>
+            <span></span>
             Computer Vision
           </div>
         </div>
@@ -737,7 +633,7 @@ function App() {
               rel="noreferrer"
               className="github-button"
             >
-              Visit My GitHub <span>↗</span>
+              Visit My GitHub <span></span>
             </a>
           </div>
 
@@ -1015,25 +911,14 @@ function App() {
                 ))}
               </div>
 
-              {project.linkType === "Live" ? (
-                <a
-                  href={project.liveUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="project-link"
-                >
-                  View Live Project <span>↗</span>
-                </a>
-              ) : (
-                <a
-                  href="https://github.com/Tommy278710"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="project-link"
-                >
-                  View on GitHub <span>↗</span>
-                </a>
-              )}
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="project-link"
+              >
+                View source code
+              </a>
             </article>
           ))}
         </div>
@@ -1169,8 +1054,7 @@ function App() {
       {/* Footer */}
       <footer className="footer">
         <p>
-          © {new Date().getFullYear()} Mustapha Tiamiyu. Built with
-          passion, curiosity, and technology.
+           {new Date().getFullYear()} Mustapha Tiamiyu. Built by Mustapha Tiamiyu.
         </p>
 
         <a href="#home">Back to top ↑</a>
