@@ -220,13 +220,13 @@ const projects = [
   },
 ];
 
-/* Portfolio styles */
+/* Skills */
 
 const skillGroups = [
   {
     title: "Artificial Intelligence",
     description:
-      "Exploring intelligent systems, AI-powered applications, and practical solutions that use technology to solve real-world problems.",
+      "Building task-specific AI applications and integrating language models into practical workflows.",
     skills: [
       "Artificial Intelligence",
       "Generative AI",
@@ -239,7 +239,7 @@ const skillGroups = [
   {
     title: "Machine Learning",
     description:
-      "Building and experimenting with machine learning systems for classification, prediction, recommendation, and intelligent decision-making.",
+      "Training and evaluating machine learning models, comparing features and checking performance on held-out data.",
     skills: [
       "Machine Learning",
       "Scikit-learn",
@@ -250,10 +250,9 @@ const skillGroups = [
   },
 
   {
-  {
     title: "Computer Vision",
     description:
-      "Exploring systems that process images and video for detection, tracking, transformation, and visual understanding.",
+      "Working with image data for face detection, image transformation and related computer vision tasks.",
     skills: [
       "Computer Vision",
       "OpenCV",
@@ -267,7 +266,7 @@ const skillGroups = [
   {
     title: "Natural Language Processing",
     description:
-      "Working with text-based systems including classification, chatbots, information retrieval, and language-focused AI applications.",
+      "Processing text for classification, information retrieval and question-answering tasks.",
     skills: [
       "NLP",
       "TF-IDF",
@@ -280,7 +279,7 @@ const skillGroups = [
   {
     title: "Application Development",
     description:
-      "Turning technical ideas into usable applications and web experiences using modern development tools and frameworks.",
+      "Building interfaces around models and data workflows with Python, Streamlit, Flask, Django and React.",
     skills: [
       "Python",
       "Django",
@@ -301,7 +300,7 @@ const experiences = [
     organization: "ICT Environment",
     title: "ICT Internship Experience",
     description:
-      "Approximately two years of practical ICT experience, gaining exposure to technology environments, troubleshooting, software, systems, digital tools, and different areas of technical work.",
+      "Two years of practical ICT experience, including troubleshooting, user support and working with common software and systems.",
     tags: [
       "ICT",
       "Technical Support",
@@ -316,11 +315,10 @@ const experiences = [
     organization: "Self-Learning & Projects",
     title: "AI and Machine Learning Engineering",
     description:
-      "Continuous learning and project development focused on AI engineering, machine learning, natural language processing, computer vision, and large language model applications.",
+      "Independent study and project work focused on machine learning engineering, natural language processing, computer vision and large language model applications.",
     tags: [
       "AI",
       "Machine Learning",
-      "Data Analysis",
       "Computer Vision",
       "NLP",
     ],
@@ -331,7 +329,7 @@ const experiences = [
     organization: "Artificial Intelligence Technology",
     title: "Higher National Diploma in Artificial Intelligence Technology",
     description:
-      "Academic training in artificial intelligence, programming, machine learning, computer vision, natural language processing, and practical technology projects.",
+      "Higher National Diploma training in artificial intelligence, programming, machine learning, computer vision and natural language processing.",
     tags: [
       "Artificial Intelligence",
       "Python",
@@ -521,20 +519,11 @@ function App() {
             </p>
 
             <p>
-              My technology journey spans more than{" "}
-              <strong>5 years</strong>. During this period, I have
-              continuously taught myself, explored new technologies,
-              studied technical concepts, built projects, experimented
-              with models, and developed practical solutions.
+              I have developed my technical knowledge through independent study, coursework and hands-on projects. I focus on understanding the methods behind a system and testing whether they solve the problem they were built for.
             </p>
 
             <p>
-              Alongside my self-learning journey, I gained approximately{" "}
-              <strong>2 years of practical ICT experience</strong>. This
-              experience exposed me to real-world technology environments
-              and helped me develop a stronger understanding of technical
-              problem-solving, systems, digital tools, and practical
-              workflows.
+              I also have two years of practical ICT experience, which strengthened my troubleshooting, user support and technical problem-solving skills.
             </p>
 
             <p>
